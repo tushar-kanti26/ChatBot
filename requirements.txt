@@ -1,0 +1,15 @@
+langchain-google-genai
+python-dotenv
+langchain
+pydantic
+langchain_core
+langchain_community
+pinecone
+langchain_pinecone
+fastapi 
+uvicorn 
+boto3
+psycopg2
+psycopg
+python-multipart
+pypdf
